@@ -1,1 +1,1 @@
-Welcome to the phpjed wiki!
+Welcome to the PHPjed wiki!
